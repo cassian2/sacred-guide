@@ -1,0 +1,17 @@
+{
+  "appId": "com.machupicchusacredguide.app",
+  "appName": "Sacred Guide",
+  "webDir": "www",
+  "server": {
+    "url": "https://app.machupicchusacred.com",
+    "cleartext": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "launchAutoHide": true,
+      "backgroundColor": "#ffffff",
+      "androidScaleType": "CENTER_CROP"
+    }
+  }
+}
